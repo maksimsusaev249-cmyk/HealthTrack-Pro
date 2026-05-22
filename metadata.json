@@ -1,0 +1,6 @@
+{
+  "name": "HealthTrack Pro",
+  "description": "Здоровье, шаги и питание",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
